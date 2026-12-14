@@ -1,0 +1,96 @@
+:root {
+  color-scheme: light;
+  --paper: #f6f8f4;
+  --ink: #172d26;
+  --muted: #4a6157;
+  --green: #205641;
+  --dark: #173c32;
+  --line: #d9e3d9;
+  --accent: #e5f49f;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.55;
+}
+*, *::before, *::after { box-sizing: border-box }
+body { margin: 0 }
+a { color: inherit }
+button, input, textarea, select { font: inherit }
+button, select { cursor: pointer }
+:focus-visible { outline: 3px solid #8251bd; outline-offset: 3px }
+h1, h2, h3, p { margin: 0 }
+h3 { line-height: 1.24 }
+.shell { max-width: 1216px; padding-inline: 32px; margin-inline: auto }
+.skip { position: fixed; top: 10px; left: 10px; transform: translateY(-200%); z-index: 5; background: white; padding: 8px }
+.skip:focus { transform: none }
+.top { border-bottom: 1px solid var(--line); background: #fcfdfb }
+.top-inner, .footer { display: flex; justify-content: space-between; align-items: center; gap: 16px }
+.top-inner { min-height: 76px }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 750; text-decoration: none; line-height: 1.2 }
+.brand small { display: block; color: var(--muted); font-weight: 500; margin-top: 3px }
+.brand-icon { display: grid; place-items: center; width: 42px; height: 42px; background: var(--dark); color: var(--accent); border-radius: 12px; font-size: 28px }
+nav { display: flex; gap: 4px }
+nav a { padding: 8px 12px; text-decoration: none; border-radius: 8px; font-weight: 650 }
+nav a[aria-current="page"], nav a:hover { background: #e7efe5 }
+main { min-height: min(65vh, 600px); padding-block: 32px }
+.hero { position: relative; padding: clamp(24px, 5.5vw, 68px); border-radius: 24px; background: var(--dark); color: white; overflow: hidden; isolation: isolate }
+.hero h1 { max-width: 680px; font-size: clamp(2.6rem, 7.5vw, 5rem); line-height: .99; letter-spacing: -.06em; margin: 14px 0 22px }
+.hero p { max-width: 425px; color: #deebe1 }
+.kicker { color: var(--accent); font-size: .8rem; font-weight: 750; text-transform: uppercase; letter-spacing: .13em }
+.hero .button { margin-top: 26px; background: var(--accent); color: #233719 }
+.hero::after { content: ""; position: absolute; z-index: -1; right: -18px; top: -84px; width: 45%; aspect-ratio: 1; opacity: .51; transform: rotate(-19deg); background: repeating-radial-gradient(ellipse at center, transparent 0 18px, #81b47d 19px 20px, transparent 21px 32px); mask-image: linear-gradient(to right, transparent 2%, black 50%) }
+.directory { margin-top: 36px }
+.directory h2, .panel h2 { font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -.035em }
+.filters { display: flex; gap: 12px; margin: 14px 0 20px; flex-wrap: wrap }
+.filters input { flex: 1 1 230px }
+.field { min-width: 0; border: 1px solid #a9bcb0; border-radius: 9px; background: white; color: var(--ink); padding: 10px 12px }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 252px), 1fr)); gap: 14px }
+.card { display: flex; flex-direction: column; align-items: flex-start; gap: 13px; min-height: 168px; padding: 18px; text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 15px }
+.card:hover { border-color: var(--green); background: #fbfdf7 }
+.card-top { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 7px }
+.card h3 { margin-top: auto; font-size: 1.22rem }
+.week-number { min-width: 38px; border-radius: 9px; padding: 7px; text-align: center; color: #214632; background: #e6efde; font-weight: 800 }
+[data-category="Dijital üretim"] .week-number { background: #f9ebcf; color: #6e490f }
+[data-category="İnternet ve güvenlik"] .week-number { background: #e1ecfa; color: #204e7b }
+[data-category="Yapay zekâ"] .week-number { background: #ebe4f7; color: #5d3b7c }
+.badge, .muted { color: var(--muted) }
+.badge { font-size: .83rem; font-weight: 650 }
+.card-bottom { display: flex; justify-content: space-between; align-items: center; width: 100%; font-size: .86rem; font-weight: 650; color: var(--green) }
+button, .button { display: inline-block; padding: 9px 14px; text-decoration: none; border: 1px solid transparent; border-radius: 9px; background: var(--green); color: #fff; font-weight: 650 }
+button:hover, .button:hover { filter: brightness(.93) }
+.secondary { background: white; color: var(--green); border-color: #adc1b5 }
+button:disabled { opacity: .55; cursor: default }
+.back { display: inline-block; margin-bottom: 15px; font-weight: 650; color: var(--green) }
+.page-title { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.05; letter-spacing: -.05em; margin-bottom: 16px }
+.narrow { max-width: 810px; margin-inline: auto }
+.panel { background: white; border: 1px solid var(--line); border-radius: 16px; padding: clamp(17px, 4vw, 30px); margin: 15px 0 }
+.panel p { margin-block: 8px 14px; white-space: pre-line }
+.activity { background: #f0f6e5 }
+.lesson-nav, .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center }
+.lesson-nav { justify-content: space-between; margin-top: 22px }
+fieldset { border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 15px 0 }
+legend { font-weight: 650; padding-inline: 5px }
+.option { display: flex; gap: 9px; padding: 8px 4px; cursor: pointer }
+.option input { accent-color: var(--green); align-self: flex-start; margin-top: 5px }
+.quiz-note { padding: 10px 12px; border-radius: 8px; background: #eff5e8 }
+.quiz-note:empty { display: none }
+.score { padding-block: 8px; font-weight: 700 }
+.progress { accent-color: var(--green); width: 100%; height: 18px }
+.progress-list { padding: 0; list-style: none }
+.progress-list li { display: flex; gap: 14px; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line) }
+.editor-field { display: grid; gap: 5px; font-weight: 650; margin-block: 10px }
+.editor-field .field { width: 100%; font-weight: 400 }
+.editor-field textarea { resize: vertical }
+details { margin: 12px 0; border: 1px solid var(--line); border-radius: 10px; padding: 12px }
+summary { cursor: pointer; font-weight: 700 }
+.footer { padding-block: 20px 30px; color: var(--muted); font-size: .86rem; border-top: 1px solid var(--line) }
+@media (max-width: 560px) {
+  .shell { padding-inline: 16px }
+  .top-inner { min-height: 68px }
+  .brand { gap: 7px; font-size: .9rem }
+  .brand-icon { width: 33px; height: 33px; font-size: 22px }
+  nav a { padding: 7px; font-size: .86rem }
+  main { padding-block: 18px 28px }
+  .hero::after { opacity: .25; width: 75% }
+  .filters select { width: 100% }
+}
