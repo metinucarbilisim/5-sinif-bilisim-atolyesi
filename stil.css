@@ -36,7 +36,7 @@ nav a[aria-current="page"], nav a:hover { background: #ebe4fa; color: #42248e }
 main { min-height: min(65vh, 600px); padding-block: 28px 42px }
 .hero { position: relative; display: grid; grid-template-columns: 1.35fr 1fr; isolation: isolate; overflow: hidden; border-radius: 29px; background: #281954; color: white; min-height: 370px }
 .hero-copy { align-self: center; padding: clamp(26px, 5vw, 64px); z-index: 1 }
-.hero h1 { font-size: clamp(2.8rem, 6.9vw, 6.15rem); line-height: .96; letter-spacing: -.073em; margin: 14px 0 21px }
+.hero h1 { font-size: clamp(2.8rem, 6vw, 5.15rem); line-height: 1.04; letter-spacing: -.073em; margin: 14px 0 21px }
 .hero h1 em { font-style: normal; color: var(--accent) }
 .hero p { max-width: 440px; color: #e8dffb }
 .kicker { color: var(--accent); font-size: .77rem; font-weight: 760; text-transform: uppercase; letter-spacing: .09em }
@@ -231,3 +231,4 @@ legend { font-weight: 720; padding-inline: 5px }
   .footer { flex-wrap: wrap; gap: 4px 16px }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration: .001ms !important; transition-duration: .001ms !important } }
+
