@@ -1,13 +1,19 @@
 # Bilişim Atölyesi
 
-5. sınıf için Türkçe, mobil uyumlu ders panosu. Başlangıç içeriği 20 haftalık özgün örnek derslerden oluşur. Etkinlik işaretleri ve sınav sonuçları öğrencinin kullandığı tarayıcıda tutulur.
+5. sınıf için 20 haftalık Türkçe ders panosu. Kampüste 66 görev, 10 atölye türü, mini sınavlar ve öğrenci portfolyosu bulunur. Site GitHub Pages üzerinde derleme gerektirmeden çalışır.
 
-## İçeriği değiştirme
+## Öğrenci için
 
-1. Sitenin altında **İçerik düzenleyici** bağlantısını aç.
-2. Haftayı seç. Konuyu, uygulamayı veya mini sınav sorularını değiştir. **Taslağı kaydet** düğmesi değişiklikleri bu tarayıcıya kaydeder.
-3. **dersler.js indir** düğmesine bas. İndirilen dosyanın adının tam olarak **dersler.js** olduğundan emin ol.
-4. GitHub deponda **Add file → Upload files** yolunu aç. Dosyayı deponun köküne yükle ve **Commit changes** düğmesine bas. Bu adım önceki dersler.js dosyasını günceller.
-5. GitHub Pages dağıtımı tamamlanınca öğrenci bağlantısını yenile. Tek bir haftayı paylaşmak için haftayı açıp adres çubuğundaki bağlantıyı kopyala.
+- **Dersler** bölümünde haftanın konu anlatımı ve kavram kartlarını aç. **Uygulamalar** ve **Mini sınav** sekmelerini kullan.
+- **Kampüs** bölümünde atölye türüne veya haftaya göre görev ara. Örneğin bilgisayar topla, ağdaki cihazları bağla, robotu kodla, piksel çizimi yap veya örneklerle tahmin denenmesine yardım et.
+- **İlerlemem** bölümünde tamamladığın görevleri, son sınav sonuçlarını, yanlışlarını ve portfolyo çalışmalarını gör.
+- İlerleme ve portfolyo bu tarayıcıya kaydedilir. Başka bir cihazda devam etmek için JSON yedeği indir ve Öğrenci Masası üzerinden yeni tarayıcıya yükle. Yükleme mevcut kayıtları değiştirmeden eksikleri ekler.
 
-GitHub Pages kurulumu için **Settings → Pages → Deploy from a branch → main → /(root) → Save** adımlarını kullan. Bilgisayarda önizlemek için dosyaları aynı klasöre çıkarıp index.html dosyasını aç.
+## İçeriği düzenleme ve yayınlama
+
+1. Sitenin altındaki **İçerik düzenleyici** bağlantısını aç. Haftayı seç.
+2. Ders metnini, kavram kartlarını, mini sınavı veya bir laboratuvar örneğini düzenle. Örneğe göre parça adları, bağlantı sırası, eğitim verisi, robot haritası veya belge şablonu gibi alanlar bulunur. Hazır bir türden yeni örnek oluşturabilir veya çalıştığın örneği çoğaltabilirsin.
+3. **Taslağı kaydet** düğmesi tarayıcıya kaydeder. **dersler.js indir** düğmesi bütün haftaların güncellenmiş içerik dosyasını oluşturur.
+4. GitHub deposunda **Add file → Upload files** yoluyla, adı tam olarak **dersler.js** olan dosyayı kök dizine yükle. **Commit changes** düğmesiyle kaydet. Pages dağıtımı tamamlanınca öğrenci bağlantısını yenile.
+
+Sitedeki dersler ve görevler örnek içeriktir. Hesap oturumu veya merkezi sınıf kaydı yoktur. Bilgisayarda denemek için dosyaları aynı klasöre çıkar ve index.html dosyasını aç.
